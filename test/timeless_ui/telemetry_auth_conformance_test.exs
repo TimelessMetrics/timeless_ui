@@ -1,10 +1,10 @@
 defmodule TimelessUI.TelemetryAuthConformanceTest do
   use ExUnit.Case, async: true
 
-  # Cross-implementation conformance (timeless-libsql AUTH_OPT_IN_PLAN.md
+  # Cross-implementation conformance (timeless-sqlite AUTH_OPT_IN_PLAN.md
   # §6.3). TelemetryAuth and timeless-authctl are two independent producers
   # of one token format, reconciled only by the Rust verifier. This golden is
-  # committed as `elixir-token.txt` in timeless-libsql's
+  # committed as `elixir-token.txt` in timeless-sqlite's
   # `servers/crates/timeless-api-common/tests/conformance/`, where the
   # verifier's conformance test must accept it. If the wire construction
   # here changes, this test fails BEFORE the Rust side does — regenerate the

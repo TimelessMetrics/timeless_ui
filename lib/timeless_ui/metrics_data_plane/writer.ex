@@ -5,7 +5,7 @@ defmodule TimelessUI.MetricsDataPlane.Writer do
 
   The HTTP batch is transport only. Series buffering, the authoritative
   4,096-point compression threshold, rollups, and durability remain inside
-  the timeless-libsql extension.
+  the timeless-sqlite extension.
   """
 
   alias TimelessUI.MetricsDataPlane.Client

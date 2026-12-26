@@ -9,7 +9,7 @@ defmodule TimelessUI.TelemetryAuthTest do
   alias TimelessUI.TelemetryAuth.{Audit, Policy, Revocation, SigningKey}
   alias TimelessUI.TelemetryDataPlane.Policy, as: RuntimePolicy
 
-  @libsql Path.expand("../../../timeless-libsql", __DIR__)
+  @libsql Path.expand("../../../timeless-sqlite", __DIR__)
   @metrics_binary Path.join(@libsql, "servers/target/release/timeless-metrics-api")
   @extension Path.join(@libsql, "target/release/libtimeless_ext.so")
 
@@ -284,7 +284,7 @@ defmodule TimelessUI.TelemetryAuthTest do
                TimelessUI.MetricsDataPlane.Client.stats(process: owner_name)
     end
   else
-    @tag skip: "build the timeless-libsql extension and metrics release binary"
+    @tag skip: "build the timeless-sqlite extension and metrics release binary"
     test "live Rust owner fails closed and recovers across token rotation and control disconnect" do
       :ok
     end

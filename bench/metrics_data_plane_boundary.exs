@@ -7,7 +7,7 @@ defmodule MetricsDataPlaneBoundaryBench do
 
   def run do
     workspace = Path.expand("../..", __DIR__)
-    libsql = Path.join(workspace, "timeless-libsql")
+    libsql = Path.join(workspace, "timeless-sqlite")
 
     binary =
       System.get_env("TIMELESS_METRICS_API_BINARY") ||

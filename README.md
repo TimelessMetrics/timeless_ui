@@ -9,14 +9,14 @@
 <h3 align="center">Real-Time Metrics Visualization & Network Monitoring</h3>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/awksedgreep/timeless_ui.svg" alt="License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/TimelessMetrics/timeless_ui.svg" alt="License"></a>
 </p>
 
 ---
 
 > "I found it ironic that the first thing you do to time series data is squash the timestamp. That's how the name Timeless was born." --Mark Cotner
 
-A Phoenix LiveView application for real-time metrics visualization and network monitoring. Part of the [Timeless](https://github.com/awksedgreep/timeless_metrics) stack.
+A Phoenix LiveView application for real-time metrics visualization and network monitoring. Part of the [Timeless](https://github.com/TimelessMetrics/timeless_metrics) stack.
 
 ## Features
 
@@ -116,7 +116,7 @@ callers. It rejects inline credentials. Nothing is imported automatically.
 ## Rust/libSQL telemetry data plane
 
 The production Stack starts three signal-specific Rust OS processes for
-metrics, logs, and traces. Each process exclusively owns its `timeless-libsql`
+metrics, logs, and traces. Each process exclusively owns its `timeless-sqlite`
 database; Phoenix owns sessions, token issuance, authorization policy,
 tenancy, Canvas, dashboards, poller policy, cluster administration, and UI
 state. Startup detects or converts legacy storage before a child becomes

@@ -68,7 +68,7 @@ defmodule TimelessUI.MixProject do
       {:dns_cluster, "~> 0.3"},
       {:swoosh, "~> 1.4"},
       {:bandit, "~> 1.5"},
-      {:timeless_canvas, github: "awksedgreep/timeless_canvas", branch: "main"},
+      {:timeless_canvas, github: "TimelessMetrics/timeless_canvas", branch: "main"},
       {:opentelemetry_phoenix, "~> 2.0"},
       {:opentelemetry_bandit, "~> 0.3.0"},
       {:opentelemetry_ecto, "~> 1.2"},
