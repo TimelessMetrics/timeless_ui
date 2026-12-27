@@ -9,7 +9,7 @@
 <h3 align="center">Real-Time Metrics Visualization & Network Monitoring</h3>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/TimelessMetrics/timeless_ui.svg" alt="License"></a>
+  <a href="LICENSE"><img src="https://raw.githubusercontent.com/TimelessMetrics/timeless_ui/main/docs/badges/license.svg" alt="License"></a>
 </p>
 
 ---
